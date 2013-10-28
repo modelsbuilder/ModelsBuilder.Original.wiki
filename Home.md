@@ -34,4 +34,3 @@ public partial class Page : PublishedContentModel
 Well -- it won't work for you, because a few stuff are missing or hard-coded (connection string...) at the moment. Plus it requires a version of 6.2.0 that has a few things made public instead of internal.
 
 But... time will come...
-}

@@ -21,7 +21,7 @@ Set the "Custom Tool" for that file to "ZbuModelsBuilder"
 Set the "Custom Tool Namespace" for that file to "MyModels"  
 Save the file...
 
-And it will generate, underneath that file, NewsItem.generated.cs, corresponding to your NewsItem content type, looking like:
+And it will connect to your Umbraco instance, and generate, underneath that file, NewsItem.generated.cs, corresponding to your NewsItem content type, looking like:
 
 ```csharp
 namespace MyModels
@@ -34,7 +34,7 @@ namespace MyModels
 }
 ```
 
-And then create an MVC view such as
+And then you can create an MVC view such as
 ```razor
 @inherits UmbracoViewPage<NewsItem>
 @using MyModels

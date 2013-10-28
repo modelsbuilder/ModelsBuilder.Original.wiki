@@ -24,16 +24,20 @@ Save the file...
 And it will generate, underneath that file, NewsItem.generated.cs, corresponding to your NewsItem content type, looking like:
 
 ```csharp
-public partial class NewsItem : PublishedContentModel
+namespace MyModels
 {
-  public string Title { get { return this.GetPropertyValue<string>("title"); } }
-  public IHtmlString BodyText { get { return this.GetPropertyValue<IHtmlString>("bodyText"); } }
+  public partial class NewsItem : PublishedContentModel
+  {
+    public string Title { get { return this.GetPropertyValue<string>("title"); } }
+    public IHtmlString BodyText { get { return this.GetPropertyValue<IHtmlString>("bodyText"); } }
+  }
 }
 ```
 
 And then create an MVC view such as
-```cshtml
+```razor
 @inherits UmbracoViewPage<NewsItem>
+@using MyModels
 <h1>@Model.Title</h1>
 @Model.BodyText
 ```

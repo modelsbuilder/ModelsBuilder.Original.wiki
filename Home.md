@@ -21,15 +21,23 @@ Set the "Custom Tool" for that file to "ZbuModelsBuilder"
 Set the "Custom Tool Namespace" for that file to "MyModels"  
 Save the file...
 
-And it will generate, underneath that file, Page.generated.cs, corresponding to your Page content type, looking like:
+And it will generate, underneath that file, NewsItem.generated.cs, corresponding to your NewsItem content type, looking like:
 
 ```csharp
-public partial class Page : PublishedContentModel
+public partial class NewsItem : PublishedContentModel
 {
   public string Title { get { return this.GetPropertyValue<string>("title"); } }
   public IHtmlString BodyText { get { return this.GetPropertyValue<IHtmlString>("bodyText"); } }
 }
 ```
+
+And then create an MVC view such as
+```cshtml
+@inherits UmbracoViewPage<NewsItem>
+<h1>@Model.Title</h1>
+@Model.BodyText
+```
+And enjoy!
 
 Well -- it won't work for you, because a few stuff are missing or hard-coded (connection string...) at the moment. Plus it requires a version of 6.2.0 that has a few things made public instead of internal.
 

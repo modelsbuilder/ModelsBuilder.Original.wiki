@@ -1,4 +1,4 @@
-ZpqrtBnk Umbraco Models Builder
+ZpqrtBnk Umbraco Models Builder  
 Copyright (C) Pilotine - ZpqrtBnk 2013  
 Distributed under the MIT license
 

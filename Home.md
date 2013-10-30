@@ -16,13 +16,17 @@ It runs on a modified 6.2.0 Umbraco version so it will
 
 # Usage
 
-# Website integration
+## Website integration
 
 This is for people not wanting to use Visual Studio. And it requires that the Umbraco website is running in FullTrust mode. Deploy the Zbu.ModelsBuilder.AspNet project to the Umbraco bin directory, and copy the GeneraleModelsDashboard.ascx wherever you want. Declare that ascx in the dashboard.config file.
 
 Then, when you go to that dashboard, you can click on a button to generate models. Models file go to ~/App_Data/Models, while a special build.models file goes to ~/App_Core. Removing ~/App_Core/build.models disables the models entirely. Note that generating the models imply touching build.models, which in turn imply restarting the app domain.
 
-# Visual Studio extension
+## Console application
+
+Does not exist yet, should come soon.
+
+## Visual Studio extension
 
 This is the preferred solution for people running Visual Studio. Install the Visual Studio extension. Then...  
 Create a file named "Foo.cs" in your solution.  

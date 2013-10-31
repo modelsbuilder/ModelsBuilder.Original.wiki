@@ -63,6 +63,19 @@ Should document how to customize models, exclude types and properties...
 
 Because generated classes are partial, you can extend them with your own partial to implement whatever you want.
 
+To use a different class name (default being derived from the alias):
+```csharp
+using Zbu.ModelsBuilder;
+namespace MyModels
+{
+  // alias is myModelType but class should be named MyModel
+  [PublishedContentModel("myModelType")]
+  public partial class MyModel
+  {
+  }
+}
+```
+
 To exclude a type from the generation, just make sure that a file containing the following is present in the appropriate directory:
 ```csharp
 using Zbu.ModelsBuilder;

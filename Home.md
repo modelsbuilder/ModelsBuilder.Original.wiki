@@ -6,15 +6,7 @@ Distributed under the MIT license
 
 ## Intro
 
-An experimental tool that can generate a complete set of
-strongly-typed published content models for Umbraco 6.2+
-to be used in the MVC views. Either from the Umbraco UI,
-from the command line, or from Visual Studio.
-
-DISCLAIMER: THIS CODE IS UNSTABLE AND FOR INFO ONLY !!
-
-It runs on a modified 6.2.0 Umbraco version so it will
-*not* compile on the stock code from Umbraco's repo.
+An experimental tool that can generate a complete set of strongly-typed published content models for Umbraco 6.2+ to be used in the MVC views. Either from the Umbraco UI, from the command line, or from Visual Studio.
 
 ## What it does
 
@@ -38,13 +30,15 @@ Which gives you strongly typed models that you can use in MVC views, because the
 @Model.BodyText
 ```
 
-TODO: document what happens with MIXINS, how to override definitions, etc.
+The models inheritance tree is respected, ie models inherit from each other if required. Mixins are represented by interfaces.
 
 # Usage
 
 ## Website integration
 
-This is for people not wanting to use Visual Studio. And it requires that the Umbraco website is running in FullTrust mode. Deploy the Zbu.ModelsBuilder.AspNet project to the Umbraco bin directory, and copy the GeneraleModelsDashboard.ascx wherever you want. Declare that ascx in the dashboard.config file.
+This is for people not wanting to use Visual Studio. And it requires that the Umbraco website is running in FullTrust mode. Deploy the Zbu.ModelsBuilder.AspNet project to the Umbraco bin directory, and copy the GenerateModelsDashboard.ascx wherever you want. Declare that ascx in the dashboard.config file.
+
+Note that the user running the generator must have permission to access the developer section.
 
 Then, when you go to that dashboard, you can click on a button to generate models. Models file go to ~/App_Data/Models, while a special build.models file goes to ~/App_Core. Removing ~/App_Core/build.models disables the models entirely. Note that generating the models imply touching build.models, which in turn imply restarting the app domain.
 
@@ -55,9 +49,10 @@ Does not exist yet, should come soon.
 ## Visual Studio extension
 
 This is the preferred solution for people running Visual Studio. Install the Visual Studio extension. Then...  
-Create a file named "Foo.cs" in your solution.  
+Go to Tools | Options | Zbu | Models Builder and set the database connection string and provider  
+Create a file named "BuildModels.cs" (or anything else) in your solution.  
 Set the "Custom Tool" for that file to "ZbuModelsBuilder"  
-Set the "Custom Tool Namespace" for that file to "MyModels" or whatever you want  
+Set the "Custom Tool Namespace" for that file to "MyModels" or whatever you want or leave it blank  
 Save the file...
 
 And it will connect to your Umbraco instance, and generate, underneath that file, all the *.generated.cs files. You will then need to build and deploy your website as usual.
@@ -65,3 +60,35 @@ And it will connect to your Umbraco instance, and generate, underneath that file
 # Next
 
 Should document how to customize models, exclude types and properties...
+
+Because generated classes are partial, you can extend them with your own partial to implement whatever you want.
+
+To exclude a type from the generation, just make sure that a file containing the following is present in the appropriate directory:
+```csharp
+using Zbu.ModelsBuilder;
+[assembly: IgnoreContentType("alias")]
+```
+To exclude a property from the generation, two solutions. Either mark the type itself:
+```csharp
+using Zbu.ModelsBuilder;
+namespace MyModels
+{
+  [IgnorePropertyTypeType("alias")]
+  public partial class MyModel
+  {
+  }
+}
+```
+
+Or mark a property, usually because you are providing your own implementation:
+```csharp
+using Zbu.ModelsBuilder;
+namespace MyModels
+{
+  public partial class MyModel
+  {
+    [IgnorePropertyTypeType("alias")]
+    public string MyProperty { get { return this.GetPropertyValue<string>("alias"); } }
+  }
+}
+```

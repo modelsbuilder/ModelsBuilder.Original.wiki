@@ -32,6 +32,10 @@ Which gives you strongly typed models that you can use in MVC views, because the
 
 The models inheritance tree is respected, ie models inherit from each other if required. Mixins are represented by interfaces.
 
+## What it does not
+
+This is a "code-after" approach ie it only generates code from models that already exist in Umbraco. It is not generating models based on code, that would be "code-first". You'd want to look at Lars-Erik [Umbraco.CodeGen](https://github.com/lars-erik/Umbraco.CodeGen) project, which glue together Kevin's [uSync](https://github.com/KevinJump/jumps.umbraco.usync) and models generation.
+
 # Usage
 
 ## Website integration

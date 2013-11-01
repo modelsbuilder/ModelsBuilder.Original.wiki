@@ -38,6 +38,8 @@ The models inheritance tree is respected, ie models inherit from each other if r
 
 This is for people not wanting to use Visual Studio. And it requires that the Umbraco website is running in FullTrust mode. Deploy the Zbu.ModelsBuilder.AspNet project to the Umbraco bin directory, and copy the GenerateModelsDashboard.ascx wherever you want. Declare that ascx in the dashboard.config file.
 
+Alternatively, once you've built the project, there will be an Umbraco package in the pkg directory below the AspNet project, that you can install.
+
 Note that the user running the generator must have permission to access the developer section.
 
 Then, when you go to that dashboard, you can click on a button to generate models. Models file go to ~/App_Data/Models, while a special build.models file goes to ~/App_Core. Removing ~/App_Core/build.models disables the models entirely. Note that generating the models imply touching build.models, which in turn imply restarting the app domain.

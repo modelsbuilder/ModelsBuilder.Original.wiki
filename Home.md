@@ -40,9 +40,7 @@ This is a "code-after" approach ie it only generates code from models that alrea
 
 ## Website integration
 
-This is for people not wanting to use Visual Studio. And it requires that the Umbraco website is running in FullTrust mode. Deploy the Zbu.ModelsBuilder.AspNet project to the Umbraco bin directory, and copy the GenerateModelsDashboard.ascx wherever you want. Declare that ascx in the dashboard.config file.
-
-Alternatively, once you've built the project, there will be an Umbraco package in the pkg directory below the AspNet project, that you can install.
+This is for people not wanting to use Visual Studio. And it requires that the Umbraco website is running in FullTrust mode. Once you've built the project, you will find an Umbraco package in the pkg directory below the AspNet project, that you can install. Install that package, and there will be a new dashboard in the developer sectino.
 
 Note that the user running the generator must have permission to access the developer section.
 

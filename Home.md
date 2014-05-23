@@ -124,3 +124,11 @@ namespace MyModels
   }
 }
 ```
+
+# Models
+
+The models have extra static properties and methods:
+- GetModelContentType() returns the PublishedContentType.
+- GetModelPropertyType(x => x.Valueint) returns the PublishedPropertyType for the specified property (useful to retrieve the preValues, etc).
+- ModelItemType returns the content type item type (media, content...).
+- ModelTypeAlias returns the content type alias.

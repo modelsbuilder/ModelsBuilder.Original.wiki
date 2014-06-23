@@ -1,4 +1,4 @@
-[[Zbu Models Builder|ZbuModelsBuilder]]  
+[[Zbu Models Builder|Zbu.ModelsBuilder]]  
 [[IPublishedContentModelFactory]]  
 [[Using the Builder|UsingTheModelsBuilder]]  
 [[Site Integration Configuration|SiteIntegrationConfiguration]]  

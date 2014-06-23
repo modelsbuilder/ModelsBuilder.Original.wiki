@@ -14,7 +14,9 @@ With Live models, models are generated and compiled on the fly, in memory, at ru
 
 Requires that the _Site Integration_ package is installed, either via NuGet or as an Umbraco package, and that App_Code models are enabled (see configuration, below).
 
-With App_Code models, models must be explicitely generated via the Zbu.ModelsBuilder dashboard in the _developer_ back-end section. When models generation is triggered, model files are created in the **~/App_Data/Models** folder. Then, a **~/App_Code/build.models** file is created or touched, in order to cause Umbraco to compile the model files. Each time models are generated, Umbraco restarts. Whenever a content type is modified, models must be manually generated. If there are some **filename.cs** files in **~/App_Data/Models**, the models builder will parse them for instructions (see ??? below).
+With App_Code models, models must be explicitely generated via the Zbu.ModelsBuilder dashboard in the _developer_ back-end section. When models generation is triggered, model files are created in the **~/App_Data/Models** folder. Then, a **~/App_Code/build.models** file is created or touched, in order to cause Umbraco to compile the model files. Each time models are generated, Umbraco restarts. Whenever a content type is modified, models must be manually generated.
+
+If there are some **filename.cs** files in **~/App_Data/Models**, the models builder will parse them for instructions (see [[Models Generation Configuration|ModelsGenerationConfiguration]]).
 
 ### AppData models
 
@@ -29,20 +31,10 @@ Requires that the _Site Integration_ package is installed, either via NuGet or a
 Then you need to:
 * Go to **Tools** | **Options** | **Zbu** | **ModelsBuilder Options** and configure the url to your website (eg http://www.example.com), and a logon and password for an Umbraco user that has permission to access the _developer_ section.
 * Create a folder in your solution -- pick your own name. Within that folder, create a CSharp file -- again, pick your own name. The file can contain code, or just be empty. Edit the properties of the file and set the **Custom tool** value to **ZbuModelsBuilder**. Save the file, or right-click and _Run Custom Tool_. New files should appear underneath the file.
-If there are some **filename.cs** files in the models folder, the models builder will parse them for instructions (see ??? below).
 
-### Instruction for models
+If there are some **filename.cs** files in the models folder, the models builder will parse them for instructions (see [[Models Generation Configuration|ModelsGenerationConfiguration]]).
 
-Document the attributes:
-* IgnoreContentType
-* IgnorePropertyType
-* ImplementContentType
-* ImplementPropertyType
-* ModelsNamespace
-* ModelsBaseClass
-* ModelsUsing
-* RenameContentType
-* RenamePropertyType
+If you generate models in the main site project, where the _Site Integration_ package is already installed, then that is all you need. If you generate models in a separate library project, you must reference some libraries by installing the _Libraries_ project in order to build the models.
 
 ### Site Integration Configuration
 

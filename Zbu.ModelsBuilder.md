@@ -1,7 +1,3 @@
-ZpqrtBnk Umbraco Models Builder  
-Copyright (C) Pilotine - ZpqrtBnk 2013-2014  
-Distributed under the MIT license
-
 ### Introduction
 
 Zbu.ModelsBuilder is an experimental tool that can generate a complete set of strongly-typed published content models for Umbraco 7.1.4+. These models can be used anywhere content is retrieved from the content cache, ie in MVC views, controllers, etc. In other words, the content cache does not just return `IPublishedContent` objects anymore, but strongly typed models.

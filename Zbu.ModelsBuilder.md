@@ -1,3 +1,7 @@
+### Status
+
+Version 2.0.0-beta002 was released on june 23, 2014 for evaluation & review. Enjoy!
+
 ### Introduction
 
 Zbu.ModelsBuilder is an experimental tool that can generate a complete set of strongly-typed published content models for Umbraco 7.1.4+. These models can be used anywhere content is retrieved from the content cache, ie in MVC views, controllers, etc. In other words, the content cache does not just return `IPublishedContent` objects anymore, but strongly typed models.
@@ -26,9 +30,7 @@ The models builder respects the content types inheritance tree, ie models inheri
 
 The models builder is a "code-after" solution. It only generates code from content types that already exist in Umbraco. It is not a "code-first" solution -- code-first is a much more complex question.
 
-### Status
-
-As of june 23, 2014 the project is being polished so that a beta release can be published before the end of the month. Stay tuned!
+And once you are using strongly typed models, there are some [[cool things|CoolThingsWithModels]] that you can do!
 
 ### Documentation
 

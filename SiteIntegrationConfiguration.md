@@ -6,4 +6,6 @@ When running in a website, the models builder supports the following application
 * `Zbu.ModelsBuilder.EnableAppDataModels` - can be `true` or `false` (default), indicates that "App_Data" models should be activated (see above).
 * `Zbu.ModelsBuilder.ModelsNamespace` - (string), specifies the generated models namespace.
 
+**WARN: due to a mistake, version 2.0.0-beta2 does not use EnableAppCodeModels but CreateAppCodeModelsFile. This will change with the next release to respect what's documented above.**
+
 Note that `Zbu.ModelsBuilder.EnableLiveModels`, `Zbu.ModelsBuilder.EnableAppCodeModels` and `Zbu.ModelsBuilder.EnableAppDataModels` are exclusive. Only one should be true at a time, else an exception will be thrown.

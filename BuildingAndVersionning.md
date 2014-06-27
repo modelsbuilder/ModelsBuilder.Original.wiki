@@ -1,3 +1,24 @@
 ### Build
 
+In order to build the solution we need the following files in `lib/umbraco`:
+* `businesslogic.dll`
+* `interfaces.dll`
+* `umbraco.dll`
+* `Umbraco.Core.dll`
+* `Newtonsoft.Json.dll`
+
+These files should match the target Umbraco version.
+
+Then the solution should just build.
+
 ### Versionning
+
+When creating a new version, follow these steps:
+
+Edit `Zbu.ModelBuilder\Properties\CommonInfo.cs` and set the assembly-level attributes. There are instructions in that file.
+
+Edit `Zbu.ModelBuilder.AspNet\package.xml` and set the Umbraco version requirement.
+
+Edit `Zbu.ModelBuilder.CustomTool\source.extension.vsixmanifest` and set the identity version, which should be the value of `AssemblyVersion` from `CommonInfo.cs`.
+
+Edit `Zbu.ModelBuilder.AspNet\ModelsBuilderApiController.cs` and set the client/server compatibility infos. Bump the `MinClientVersion` when the server breaks compatibility. `MaxClientVersion` should probably always be `Builder.Version`.

@@ -4,7 +4,7 @@ The models builder can be used in different modes:
 * AppData models
 * Visual Studio
 
-### Live models
+### Pure Live models
 
 Requires that the _Site Integration_ package is installed, either via NuGet or as an Umbraco package, and that Live models are enabled (see [[Site Integration Configuration|SiteIntegrationConfiguration]]).
 
@@ -18,11 +18,21 @@ With App_Code models, models must be explicitely generated via the Zbu.ModelsBui
 
 If there are some **filename.cs** files in **~/App_Data/Models**, the models builder will parse them for instructions (see [[Models Generation Configuration|ModelsGenerationConfiguration]]).
 
+### Dll models
+
+Requires that the _Site Integration_ package is installed, either via NuGet or as an Umbraco package, and that Dll models are enabled (see [[Site Integration Configuration|SiteIntegrationConfiguration]]).
+
+With Dll models, everything works as with App_Code models, but the **~/App_Code/build.models** file is never generated. Instead, a DLL named after the models namespace is generated in **~/bin**. Each time models are generated, Umbraco restarts. Whenever a content type is modified, models must be manually generated.
+
 ### AppData models
 
 Requires that the _Site Integration_ package is installed, either via NuGet or as an Umbraco package, and that App_Data models are enabled (see [[Site Integration Configuration|SiteIntegrationConfiguration]]).
 
 With App_Data models, everything works as with App_Code models, but the **~/App_Code/build.models** file is never generated. This means that models are never compiled. You need to explicitely copy those files to App_Code, or to your Visual Studio solution, for them to get compiled. This is the way to "just generate models".
+
+### Live App_Code/Dll models
+
+When App_Code or Dll models are configured, *and* Live models are also configured, then everything works as with App_Code or Dll models, and in addition models are automatically re-generated every time a content type (or data type) is modified. Which restarts Umbraco. So you don't need to go and press the button, but Umbraco may keep restarting. Up to you.
 
 ### Visual Studio
 

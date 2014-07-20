@@ -9,6 +9,8 @@ In order to build the solution we need the following files in `lib/umbraco`:
 
 These files should match the target Umbraco version.
 
+Because we're building a [Visual Studio Extensions](http://msdn.microsoft.com/en-us/library/dd885119.aspx) you will need to install the proper [Visual Studio SDK](http://msdn.microsoft.com/en-us/library/bb166441.aspx).
+
 Then the solution should just build.
 
 ### Versionning

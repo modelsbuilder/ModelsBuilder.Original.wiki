@@ -9,7 +9,7 @@ In order to build the solution we need the following files in `lib/umbraco`:
 
 These files should match the target Umbraco version.
 
-Because we're building a [Visual Studio Extensions](http://msdn.microsoft.com/en-us/library/dd885119.aspx) you will need to install the proper [Visual Studio SDK](http://msdn.microsoft.com/en-us/library/bb166441.aspx).
+Because we're building a [Visual Studio Extensions](http://msdn.microsoft.com/en-us/library/dd885119.aspx) you will need to install the proper [Visual Studio SDK](http://msdn.microsoft.com/en-us/library/bb166441.aspx), or else Visual Studio will complain that *Zbu.ModelsBuilder.CustomTool\Zbu.ModelsBuilder.CustomTool.csproj: The application which this project type is based on was not found*.
 
 Then the solution should just build.
 

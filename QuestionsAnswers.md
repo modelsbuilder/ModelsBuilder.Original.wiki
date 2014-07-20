@@ -8,17 +8,17 @@ You need to properly exclude the generic type from the list of types you pass to
 
 **Example:**
 
-public class PublishedContentFactoryInit : ApplicationEventHandler
-{
-    protected override void ApplicationStarting(UmbracoApplicationBase umbracoApplication, ApplicationContext applicationContext)
-    {
-        var types = PluginManager.Current.ResolveTypes<PublishedContentModel>()
-            .Except(new []
-            {
-                typeof(YourGenericType<>),
-                typeof(SecondGenericTypeWithMultipleGenericTypes<,>)
-            });
+`public class PublishedContentFactoryInit : ApplicationEventHandler`
+`{`
+    `protected override void ApplicationStarting(UmbracoApplicationBase umbracoApplication, ApplicationContext applicationContext)`
+    `{`
+        `var types = PluginManager.Current.ResolveTypes<PublishedContentModel>()`
+            `.Except(new []`
+            `{`
+                `typeof(YourGenericType<>),`
+                `typeof(SecondGenericTypeWithMultipleGenericTypes<,>)`
+            `});`
 
-        PublishedContentModelFactoryResolver.Current.SetFactory(new PublishedContentModelFactory(types));            
-    }
-} 
+        `PublishedContentModelFactoryResolver.Current.SetFactory(new PublishedContentModelFactory(types));            `
+    `}`
+`} `

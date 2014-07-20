@@ -8,8 +8,7 @@ You need to properly exclude the generic type from the list of types you pass to
 
 **Example:**
 
-`
-public class PublishedContentFactoryInit : ApplicationEventHandler
+`public class PublishedContentFactoryInit : ApplicationEventHandler
 {
     protected override void ApplicationStarting(UmbracoApplicationBase umbracoApplication, ApplicationContext applicationContext)
     {

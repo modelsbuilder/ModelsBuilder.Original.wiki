@@ -23,4 +23,4 @@ Edit `Zbu.ModelBuilder.AspNet\package.xml` and set the Umbraco version requireme
 
 Edit `Zbu.ModelBuilder.CustomTool\source.extension.vsixmanifest` and set the identity version, which should be the value of `AssemblyVersion` from `CommonInfo.cs`.
 
-Edit `Zbu.ModelBuilder.AspNet\ModelsBuilderApiController.cs` and set the client/server compatibility infos. Bump the `MinClientVersion` when the server breaks compatibility. `MaxClientVersion` should probably always be `Builder.Version`.
+Edit `Zbu.ModelBuilder\Compatibility.cs` and set the client/server compatibility infos. Bump the `MinClientVersionSupportedByServer` when the server breaks compatibility. Bump `MinServerVersionSupportingClient` when appropriate (see notes in the file).

@@ -1,6 +1,6 @@
 ### Status
 
-Check the [releases] page for details about the latest release.
+Check the [releases](https://github.com/zpqrtbnk/Zbu.ModelsBuilder/releases) page for details about the latest release.
 
 ### Introduction
 

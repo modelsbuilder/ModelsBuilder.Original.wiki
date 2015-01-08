@@ -1,6 +1,6 @@
 ### Status
 
-Version 2.0.0-beta014 was released on july 25, 2014 for evaluation & review. Enjoy!
+Check the [releases] page for details about the latest release.
 
 ### Introduction
 

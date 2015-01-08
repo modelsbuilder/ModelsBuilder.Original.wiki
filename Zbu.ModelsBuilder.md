@@ -35,7 +35,9 @@ And once you are using strongly typed models, there are some [[cool things|CoolT
 ### Installing
 
 You can get the nuget package here: [https://www.nuget.org/packages/Zbu.ModelsBuilder.AspNet/](https://www.nuget.org/packages/Zbu.ModelsBuilder.AspNet/)
+
 The umbraco package can be found here:[http://our.umbraco.org/projects/developer-tools/zbumodelsbuilder](http://our.umbraco.org/projects/developer-tools/zbumodelsbuilder)
+
 And the visual studio plugin can be found here: [https://visualstudiogallery.msdn.microsoft.com/3ac3afd4-09db-4c4f-89aa-6ce9e8e7c046](https://visualstudiogallery.msdn.microsoft.com/3ac3afd4-09db-4c4f-89aa-6ce9e8e7c046)
 
 ### Documentation

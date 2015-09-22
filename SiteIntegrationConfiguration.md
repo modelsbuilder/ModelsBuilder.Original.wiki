@@ -7,6 +7,7 @@ When running in a website, the models builder supports the following application
 * `Zbu.ModelsBuilder.EnableDllModels` - can be `true` or `false` (default), indicates that "Dll" models should be activated.
 * `Zbu.ModelsBuilder.ModelsNamespace` - (string), specifies the generated models namespace.
 * `Zbu.ModelsBuilder.LanguageVersion` - (string), indicates the C# language version, is `CSharp5` by default but can be set to `CSharp6` or `Experimental` to try the new C# features.
+* `Zbu.ModelsBuilder.FlagOutOfDateModels` - (boolean), indicates whether out-of-date models (ie after a content type or data type has been modified) should be flagged.
 
 **WARN: due to a mistake, version 2.0.0-beta2 does not use EnableAppCodeModels but CreateAppCodeModelsFile. This is fixed in version 2.0.0-beta8.**
 

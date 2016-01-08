@@ -14,3 +14,7 @@ When running in a website, the models builder supports the following application
 Note that `Zbu.ModelsBuilder.EnableDllModels`, `Zbu.ModelsBuilder.EnableAppCodeModels` and `Zbu.ModelsBuilder.EnableAppDataModels` are exclusive. Only one should be true at a time, else an exception will be thrown.
 
 Same for `Zbu.ModelsBuilder.EnableAppDataModels` and `Zbu.ModelsBuilder.EnableLiveModels`.
+
+In other words, use..
+* `EnableAppDataModels` alone or with only `EnableDllModels`
+* `EnableLiveModels` alone or with either `EnableAppCodeModels` OR `EnableDllModels` but not both

@@ -1,4 +1,6 @@
-[[Zbu Models Builder|Zbu.ModelsBuilder]]  
+[[Umbraco Models Builder (v3+)|Umbraco.ModelsBuilder]]  
+***
+[[Zbu Models Builder (v2)|Zbu.ModelsBuilder]]  
 [[IPublishedContentModelFactory]]  
 [[Using the Builder|UsingTheModelsBuilder]]  
 [[Site Integration Configuration|SiteIntegrationConfiguration]]  

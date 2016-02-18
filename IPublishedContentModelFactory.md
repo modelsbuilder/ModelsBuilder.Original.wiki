@@ -18,7 +18,7 @@ public IPublishedContent CreateModel(IPublishedContent content)
 }
 ```
 
-The returned object must implement the `IPublishedContent` interface, and that can be complex. In order to facilitate this --- TODO document.
+The returned object must implement the `IPublishedContent` interface, and that can be complex. In order to facilitate this, Core supplies some base classes (see below `PublishedContentModel`, `PublishedContentExtended` and `PublishedContentWrapped`).
 
 The returned object must only depend on the original content object. Content models are _not_ view models and must be stateless, with regards to the current activity (current request, current culture...). In other words, the factory should not use information about the current request, current culture, whatever, to alter the returned object. Another way to say it: it should be possible for the factory to generate the model when Umbraco boots, and the model could be kept in memory for as long as the underlying content is not edited.
 
@@ -85,4 +85,4 @@ Which prompts **rule number 2**: content models must *not* keep references to ot
 
 The idea is that such a cache would provide easy-to-use infrastructure for you to cache values either at request's level, or "for as long as no other content is changed" -- the same that would be used internally for the cache to manage the converted values.
 
-*This is not an issue *today* but it will become an issue if/when a new cache comes. Better understand what's going on before creating models that would *not* work with a new cache*.
+This is not an issue *today* but it will become an issue if/when a new cache comes. Better understand what's going on before creating models that would *not* work with a new cache.

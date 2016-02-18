@@ -1,5 +1,3 @@
-*THIS IS WORK IN PROGRESS, OBVIOUSLY...*
-
 In order for the models builder to be used in a website, the Umbraco.ModelsBuilder NuGet package needs to be installed. Then, the following application settings (in the `appSettings` section of the `web.config` file) control what the models builder actually does:
 
 * `Umbraco.ModelsBuilder.Enable` can be `true` or `false` (default) and acts as a giant kill-switch: when false, the models builder behaves as if it were not installed at all, and all other settings are ignored.
@@ -23,6 +21,16 @@ In order for the models builder to be used in a website, the Umbraco.ModelsBuild
 * `Umbraco.ModelsBuilder.StaticMixinGetters` can be `true` (default) or `false` and indicates whether static mixin getters should be generated.
 
 * `Umbraco.ModelsBuilder.StaticMixinGetterPattern` (string, default is `Get{0}`) indicates the format of the static mixin getters.
+
+### Models Builder Dashboard
+
+When the Models Builder is installed, a new dashboard is added to the *Developers* section of Umbraco's backend. The dashboard does three things:
+
+* Details how the Models Builder is configured
+* Provides a way to generate models (in [Live]Dll and [Live]AppData modes only)
+* Reports the last error (if any) that would have prevented models from being properly generated
+
+### Models Builder API
 
 In addition, in order for the models builder to provide the API needed by the Visual Studio extension (or the console tool), the Umbraco.ModelsBUilder.Api NuGet package needs to be installed, and the following application setting needs to be configured:
 

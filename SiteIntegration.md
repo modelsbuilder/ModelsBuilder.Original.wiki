@@ -32,7 +32,7 @@ When the Models Builder is installed, a new dashboard is added to the *Developer
 
 ### Models Builder API
 
-In addition, in order for the models builder to provide the API needed by the Visual Studio extension (or the console tool), the Umbraco.ModelsBUilder.Api NuGet package needs to be installed, and the following application setting needs to be configured:
+In addition, in order for the models builder to provide the API needed by the Visual Studio extension (or the console tool), the Umbraco.ModelsBuilder.Api NuGet package needs to be installed, and the following application setting needs to be configured:
 
 * `Umbraco.ModelsBuilder.EnableApi` can be `true` or `false` (default) and controls whether the models builder provides the API.
 

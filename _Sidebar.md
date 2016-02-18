@@ -1,5 +1,6 @@
 [[Umbraco Models Builder (v3+)|Umbraco.ModelsBuilder]]  
 [[Install And Configure|Install-And-Configure]]  
+[[Builder Modes|Builder-Modes]]  
 ***
 [[Zbu Models Builder (v2)|Zbu.ModelsBuilder]]  
 [[Using the Builder|UsingTheModelsBuilder]]  

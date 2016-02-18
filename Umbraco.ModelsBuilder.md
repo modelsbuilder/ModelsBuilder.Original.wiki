@@ -38,4 +38,4 @@ At the core of the strongly typed models "experience" is the `IPublishedContentM
 
 Umbraco.ModelsBuilder is just one way to generate models for the default, built-in factory. Models can be generated either straight from the Umbraco back-end, or via a console application, or via a Visual Studio extension.
 
-_TODO: WRITE THE DOC_
+Use the TOC to the right to browse the documentation.

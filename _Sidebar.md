@@ -1,5 +1,5 @@
 [[Umbraco Models Builder (v3+)|Umbraco.ModelsBuilder]]  
-[[Site Integration|Site-Integration]]  
+[[Install And Configure|Install-And-Configure]]  
 ***
 [[Zbu Models Builder (v2)|Zbu.ModelsBuilder]]  
 [[Using the Builder|UsingTheModelsBuilder]]  

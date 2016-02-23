@@ -54,7 +54,7 @@ LiveAppData models work much in the same way, except that generation takes place
 
 With API models, the Models Builder does _not_ generate models into the Umbraco website, but exposes an API that allows external tools to retrieve models. The Models Builder source code contains a sample console tool that connects to the website and retrieve models. In addition, a Visual Studio extension is available, which enables models generation straight from Visual Studio.
 
-In both cases the API must be enabled, see [[Install And Configure|Install-And-Configure]]. 
+In both cases **an additional NuGet package must be installed**  into the site (Umbraco.ModelsBuilder.Api), and the API must be enabled, see [[Install And Configure|Install-And-Configure]].
 
 Although it is possible to enable the API while still generating models into the Umbraco website, this probably does not make much sense. Therefore, you will want to set the `Umbraco.ModelsBuilder.ModelsMode` to `Nothing` (or remove it entirely). Do _not_ disable the Models Builder entirely, though, as that would also disable the models factory (ie, models would be ignored).
 
@@ -68,3 +68,5 @@ These new files are the generated models. They are automatically added to the Vi
 If there are some non-generated CSharp files (ie `*.cs` but not `*.generated.cs`) in the folder, the Models Builder will parse them for instructions (see documentation for configuring and extending models) and Visual Studio will compile them too.
 
 In order for Visual Studio to compile the project successfully, it needs to reference the Models Builder Dll, so you probably want to install the Models Builder NuGet package in the project.
+
+**Note**: the settings/options (url, user name and password) are saved _for each solution_ in a file named after the solution, ie for solution `<solution>.sln` the file would be `<solution>.UmbracoModelsBuilder.user` in the same directory. It is therefore possible to switch between solutions without re-entering the settings. Because the file contains a password and is relevant to one developer only, it should probably _not_ be source-controlled. 

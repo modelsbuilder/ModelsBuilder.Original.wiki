@@ -2,7 +2,7 @@
 [[Install And Configure|Install-And-Configure]]  
 [[Builder Modes|Builder-Modes]]  
 [[Understand and Extend Models|Understand-And-Extend]]  
-[[Control Models Generation||Control-Generation]]  
+[[Control Models Generation|Control-Generation]]  
 ***
 [[Zbu Models Builder (v2)|Zbu.ModelsBuilder]]  
 [[Using the Builder|UsingTheModelsBuilder]]  

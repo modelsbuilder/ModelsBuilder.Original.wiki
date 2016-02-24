@@ -94,7 +94,7 @@ public partial class MyDocument
 }
 ```
 
-In modes where models are built within the site (Dll, PureLive) any `*.cs` file in the `~/App_Data/Models` directory that is _not_ a `*.generated.cs` file is preserved and compiled alongside the models. If models are built outside the side, eg in Visual Studio, just remember to include the files in the compilation.
+In modes where models are built within the site (Dll, PureLive) any `*.cs` file in the `~/App_Data/Models` directory that is _not_ a `*.generated.cs` file is preserved and compiled alongside the models. If models are built outside the site, eg in Visual Studio, just remember to include the files in the compilation.
 
 If the custom partial class provides a **constructor** that has the same signature as the generated one, it will be detected and no constructor will be generated (as that would be redundant and would not compile).
 
@@ -138,7 +138,7 @@ And to simplify the view as:
 
 #### Bad
 
-Because, by default, the content object is was is passed to views, one can be tempted to add view-related properties to the model. Some properties that do _not_ belong to a _content_ model would be (these are actual ideas that have been discussed by Models Builder users):
+Because, by default, the content object is passed to views, one can be tempted to add view-related properties to the model. Some properties that do _not_ belong to a _content_ model would be (these are actual ideas that have been discussed by Models Builder users):
 * A `HomePage` property that would walk up the tree and return the "home page" content item
 * A `Menu` property that would list the content items to display in a top menu
 * etc.

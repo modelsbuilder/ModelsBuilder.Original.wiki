@@ -22,6 +22,8 @@ Umbraco's content cache returns these objects _natively_: no need to map, conver
 @Model.BodyText
 ```
 
+**Note**: if your view inherits from `UmbracoViewPage<NewsItem>` then the model is the content item itself and the syntax is `@Model.Title`. If, on the other hand, you view inherits from `UmbracoTemplatePage<NewsItem>` then the model is a `RenderModel` instance and the syntax is `@Model.Content.Title`.
+
 The models builder respects the content types inheritance tree, ie models inherit from each other if required, and mixins (content types compositions) are represented by interfaces.
 
 The models builder is a "code-after" solution. It only generates code from content types that already exist in Umbraco. It is not a "code-first" solution--code-first is a much more complex question.

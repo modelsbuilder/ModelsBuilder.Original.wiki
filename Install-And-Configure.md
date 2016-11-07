@@ -22,6 +22,10 @@ In order for the models builder to be used in a website, the Umbraco.ModelsBuild
 
 * `Umbraco.ModelsBuilder.StaticMixinGetterPattern` (string, default is `Get{0}`) indicates the format of the static mixin getters.
 
+* `Umbraco.ModelsBuilder.ModelsDirectory` (string, default is `~/App_Data/Models`) indicates where to generate models and manage all files. Has to be a virtual directory (starting with `~/`) below the website root (see also: `AcceptUnsafeModelsDirectory`).
+
+* `Umbraco.ModelsBuilder.AcceptUnsafeModelsDirectory` (bool, default is false) indicates that the directory indicated in `ModelsDirectory` is allowed to be outside the website root (eg `~/../../some/place`). Because that can be a potential security risk, it is not allowed by default.
+
 ### Models Builder Dashboard
 
 When the Models Builder is installed, a new dashboard is added to the *Developers* section of Umbraco's backend. The dashboard does three things:

@@ -26,6 +26,8 @@ In order for the models builder to be used in a website, the Umbraco.ModelsBuild
 
 * `Umbraco.ModelsBuilder.AcceptUnsafeModelsDirectory` (bool, default is false) indicates that the directory indicated in `ModelsDirectory` is allowed to be outside the website root (eg `~/../../some/place`). Because that can be a potential security risk, it is not allowed by default.
 
+* `Umbraco.ModelsBuilder.DebugLevel` (int, default is zero) indicates the debug level. For internal / development use. Set to greater than zero to enable detailed logging.
+
 ### Models Builder Dashboard
 
 When the Models Builder is installed, a new dashboard is added to the *Developers* section of Umbraco's backend. The dashboard does three things:
